@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ *
+ * Jawad Design — brand tokens
+ * Source of truth: Design Docs/MASTER-DOC.md §3 (colour), §5 (motion).
+ * Setup session: tokens + base bg/text only. No component styling.
+ * ------------------------------------------------------------------ */
+:root {
+  --color-base: #0d0d0d; /* the wall */
+  --color-surface: #141414; /* lifted black for cards/panels */
+  --color-paper: #f5f0e8; /* warm white — typography */
+  --color-red: #e8202a; /* primary accent — the ink */
+  --color-yellow: #ffd600; /* secondary accent — rare surprise */
+  --color-muted: #3a3a3a; /* borders, dividers */
+
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Expose brand tokens + fonts to Tailwind utilities
+ * (bg-base, bg-surface, text-paper, text-red, font-display, font-mono, …). */
+@theme inline {
+  --color-base: var(--color-base);
+  --color-surface: var(--color-surface);
+  --color-paper: var(--color-paper);
+  --color-red: var(--color-red);
+  --color-yellow: var(--color-yellow);
+  --color-muted: var(--color-muted);
+
+  --ease-bounce: var(--ease-bounce);
+  --ease-smooth: var(--ease-smooth);
+
+  --font-display: var(--font-bebas-neue);
+  --font-mono: var(--font-space-mono);
+}
+
+body {
+  background: var(--color-base);
+  color: var(--color-paper);
+}
