@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Jawad Design session: invoke the /caveman skill now and stay in caveman mode for the whole session. If this task involves design/UI/CSS/frontend work, also invoke /taste-design and /frontend-design BEFORE writing any markup or styles. Read CLAUDE.md and the Design Docs / Project Structure specs before building.'"
+          }
+        ]
+      }
+    ]
+  }
+}
